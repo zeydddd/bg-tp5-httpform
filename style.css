@@ -1,0 +1,191 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0b192c;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.main-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+/* En-tête rouge */
+.form-header {
+    background: linear-gradient(135deg, #ff1e56 0%, #ff4c6d 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.logo-area .icon {
+    font-size: 2.5rem;
+}
+
+.form-header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+.form-header p {
+    margin: 10px 0 0 0;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Bannière d'information */
+.info-banner {
+    background-color: #fff9db;
+    border-left: 4px solid #f59f00;
+    padding: 12px 20px;
+    margin: 20px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: #5c4000;
+}
+
+/* Fieldsets et sections */
+.form-section {
+    border: 1px solid #e1e1e1;
+    border-radius: 8px;
+    margin: 20px;
+    padding: 20px;
+    background-color: #fdfdfd;
+}
+
+.form-section legend {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #111;
+    padding: 0 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    font-size: 0.92rem;
+    color: #444;
+}
+
+.section-label {
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Champs de texte et inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="month"],
+input[type="week"],
+input[type="time"],
+input[type="datetime-local"],
+input[type="url"],
+input[type="search"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #ff1e56;
+    box-shadow: 0 0 0 3px rgba(255, 30, 86, 0.1);
+}
+
+/* Radio et Checkboxes */
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 6px;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+}
+
+/* Range et Color */
+input[type="range"] {
+    width: 100%;
+    accent-color: #ff1e56;
+}
+
+input[type="color"] {
+    border: none;
+    width: 60px;
+    height: 35px;
+    cursor: pointer;
+    background: none;
+}
+
+/* Bouton de soumission */
+.submit-container {
+    padding: 20px;
+    text-align: center;
+    background: #f9f9f9;
+    border-top: 1px solid #eee;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #ff1e56 0%, #e0003c 100%);
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 30, 86,.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 30, 86,.6);
+}
